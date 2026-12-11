@@ -1,0 +1,78 @@
+  [    12s] B= 614 sigmoid F1=0.8996 best_ep=388 ran=408
+  [    21s] B=1007 relu    F1=0.9335 best_ep=392 ran=412
+  [    28s] B= 577 tanh    F1=0.9108 best_ep=177 ran=197
+  [    37s] B=  16 tanh    F1=0.9557 best_ep= 49 ran= 69
+  [    45s] B= 462 tanh    F1=0.9134 best_ep=184 ran=204
+  [    49s] B= 275 relu    F1=0.9378 best_ep=158 ran=178
+  [    60s] B= 563 sigmoid F1=0.8971 best_ep=314 ran=334
+  [    65s] B=  53 relu    F1=0.9509 best_ep= 52 ran= 72
+  [    72s] B= 239 sigmoid F1=0.8977 best_ep=123 ran=143
+  [    95s] B=  73 sigmoid F1=0.9472 best_ep=343 ran=363
+  [   101s] B= 188 relu    F1=0.9495 best_ep=157 ran=177
+gen  0: mean 0.9284 max 0.9557 best {'B': 16, 'act': 'tanh'} unique 12 new 12
+  [   112s] B=  52 relu    F1=0.9552 best_ep=110 ran=130
+  [   147s] B=  72 sigmoid F1=0.9479 best_ep=385 ran=405
+  [   168s] B=  73 relu    F1=0.9616 best_ep=229 ran=249
+gen  1: mean 0.9355 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   180s] B=  72 relu    F1=0.9570 best_ep=125 ran=145
+  [   205s] B=  26 relu    F1=0.9612 best_ep=158 ran=178
+  [   214s] B= 188 sigmoid F1=0.8997 best_ep=117 ran=137
+gen  2: mean 0.9411 max 0.9616 best {'B': 73, 'act': 'relu'} unique 10 new 4
+  [   229s] B= 123 relu    F1=0.9526 best_ep=183 ran=203
+  [   259s] B=  27 sigmoid F1=0.9569 best_ep=212 ran=232
+  [   268s] B=  43 relu    F1=0.9532 best_ep= 68 ran= 88
+gen  3: mean 0.9501 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   276s] B= 215 sigmoid F1=0.8992 best_ep=143 ran=163
+  [   307s] B=  65 sigmoid F1=0.9473 best_ep=300 ran=320
+gen  4: mean 0.9465 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   321s] B=  56 tanh    F1=0.9590 best_ep=134 ran=154
+  [   333s] B=  20 relu    F1=0.9606 best_ep= 52 ran= 72
+gen  5: mean 0.9506 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   344s] B= 125 relu    F1=0.9493 best_ep=140 ran=160
+  [   357s] B=  75 tanh    F1=0.9510 best_ep=114 ran=134
+  [   368s] B= 127 relu    F1=0.9541 best_ep=161 ran=181
+gen  6: mean 0.9510 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   398s] B=  20 sigmoid F1=0.9557 best_ep=166 ran=186
+gen  7: mean 0.9570 max 0.9616 best {'B': 73, 'act': 'relu'} unique 9 new 4
+  [   414s] B=  26 tanh    F1=0.9574 best_ep= 91 ran=111
+  [   434s] B=  24 sigmoid F1=0.9490 best_ep=116 ran=136
+gen  8: mean 0.9571 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   446s] B= 206 relu    F1=0.9479 best_ep=212 ran=232
+  [   481s] B=  57 sigmoid F1=0.9466 best_ep=282 ran=302
+  [   502s] B=  27 tanh    F1=0.9584 best_ep=107 ran=127
+gen  9: mean 0.9566 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   520s] B=  24 tanh    F1=0.9580 best_ep= 79 ran= 99
+gen 10: mean 0.9552 max 0.9616 best {'B': 73, 'act': 'relu'} unique 12 new 4
+  [   547s] B= 213 tanh    F1=0.9479 best_ep=360 ran=380
+  [   558s] B=  83 relu    F1=0.9517 best_ep=101 ran=121
+gen 11: mean 0.9535 max 0.9616 best {'B': 73, 'act': 'relu'} unique 12 new 4
+  [   566s] B=  95 sigmoid F1=0.9064 best_ep= 76 ran= 96
+  [   574s] B=  24 relu    F1=0.9591 best_ep= 37 ran= 57
+  [   601s] B=  72 tanh    F1=0.9532 best_ep=201 ran=221
+gen 12: mean 0.9510 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   619s] B= 584 relu    F1=0.9434 best_ep=362 ran=382
+gen 13: mean 0.9499 max 0.9616 best {'B': 73, 'act': 'relu'} unique 10 new 4
+  [   637s] B= 124 relu    F1=0.9548 best_ep=188 ran=208
+  [   648s] B= 108 relu    F1=0.9516 best_ep=107 ran=127
+  [   660s] B= 609 tanh    F1=0.9081 best_ep=169 ran=189
+gen 14: mean 0.9459 max 0.9616 best {'B': 73, 'act': 'relu'} unique 11 new 4
+  [   678s] B=  95 relu    F1=0.9551 best_ep=162 ran=182
+gen 15: mean 0.9500 max 0.9591 best {'B': 24, 'act': 'relu'} unique 12 new 4
+  [   695s] B=  43 tanh    F1=0.9547 best_ep= 84 ran=104
+  [   715s] B=  38 relu    F1=0.9595 best_ep= 92 ran=112
+  [   754s] B=  19 sigmoid F1=0.9522 best_ep=145 ran=165
+gen 16: mean 0.9516 max 0.9616 best {'B': 73, 'act': 'relu'} unique 12 new 4
+  [   774s] B=  19 tanh    F1=0.9600 best_ep= 59 ran= 79
+  [   787s] B=  81 sigmoid F1=0.9119 best_ep=107 ran=127
+  [   819s] B=  71 tanh    F1=0.9585 best_ep=242 ran=262
+gen 17: mean 0.9530 max 0.9616 best {'B': 73, 'act': 'relu'} unique 12 new 4
+  [   841s] B=  44 tanh    F1=0.9621 best_ep=156 ran=176
+gen 18: mean 0.9537 max 0.9621 best {'B': 44, 'act': 'tanh'} unique 11 new 4
+  [   862s] B=  89 sigmoid F1=0.9351 best_ep=291 ran=311
+  [   892s] B=  17 sigmoid F1=0.9536 best_ep=177 ran=197
+  [   898s] B=  45 relu    F1=0.9553 best_ep= 59 ran= 79
+gen 19: mean 0.9513 max 0.9621 best {'B': 44, 'act': 'tanh'} unique 12 new 4
+  [   909s] B=  69 tanh    F1=0.9509 best_ep=145 ran=165
+  [   920s] B=  33 tanh    F1=0.9593 best_ep=139 ran=159
+gen 20: mean 0.9539 max 0.9621 best {'B': 44, 'act': 'tanh'} unique 12 new 4
+final best: {'B': 44, 'act': 'tanh', 'fit': 0.9621338497600632} best ever: {'B': 44, 'act': 'tanh', 'fit': 0.9621338497600632} trainings: 56

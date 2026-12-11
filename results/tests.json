@@ -1,0 +1,290 @@
+{
+ "roulette": {
+  "raw": {
+   "expected": [
+    0.1736,
+    0.1718,
+    0.17,
+    0.1682,
+    0.1627,
+    0.1537
+   ],
+   "observed": [
+    0.1735,
+    0.1718,
+    0.1699,
+    0.1683,
+    0.1629,
+    0.1536
+   ],
+   "frac_p_below_0_05": 0.04,
+   "mean_p": 0.5051630016355196,
+   "best_to_worst": 1.1294117647058823
+  },
+  "window": {
+   "expected": [
+    0.244,
+    0.2238,
+    0.2036,
+    0.1835,
+    0.123,
+    0.0222
+   ],
+   "observed": [
+    0.2442,
+    0.2238,
+    0.2036,
+    0.1832,
+    0.123,
+    0.0221
+   ],
+   "frac_p_below_0_05": 0.01,
+   "mean_p": 0.5039884494390949,
+   "best_to_worst": 10.999999999999998
+  },
+  "edges": {
+   "all equal": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "all zero": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "one non-zero": [
+    0.067,
+    0.067,
+    0.733,
+    0.067,
+    0.067
+   ],
+   "single": [
+    1.0
+   ]
+  },
+  "edges_raw": {
+   "all equal": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "all zero": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+   ],
+   "one non-zero": [
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0
+   ],
+   "single": [
+    1.0
+   ]
+  }
+ },
+ "encoding": {
+  "n_chromosomes": 4096,
+  "distinct_B": 582,
+  "min_B": 16,
+  "max_B": 1024,
+  "act_counts_after_repair": {
+   "relu": 1348,
+   "sigmoid": 1363,
+   "tanh": 1385
+  },
+  "n_invalid_code_repaired": 1024,
+  "max_round_trip_rel_error": 0.0037735849056603774,
+  "crossover_ok": true,
+  "cut": 2,
+  "bo_bounds": [
+   16,
+   1024,
+   16,
+   1024
+  ]
+ },
+ "age": {
+  "L=1": {
+   "lifespans": [
+    1
+   ],
+   "replaced_per_gen": [
+    12
+   ],
+   "n_individuals": 252
+  },
+  "L=3": {
+   "lifespans": [
+    3
+   ],
+   "replaced_per_gen": [
+    4
+   ],
+   "n_individuals": 92
+  },
+  "L=6": {
+   "lifespans": [
+    6
+   ],
+   "replaced_per_gen": [
+    2
+   ],
+   "n_individuals": 52
+  }
+ },
+ "moved": {
+  "GA": {
+   "runs": 30,
+   "frac_sigmoid": 0.8,
+   "median_B": 601.0,
+   "B_within_25pct": 0.8333333333333334
+  },
+  "BO": {
+   "runs": 10,
+   "frac_sigmoid": 1.0,
+   "median_B": 599.5,
+   "B_within_25pct": 1.0
+  }
+ },
+ "flat": {
+  "ga_unique_final": 10,
+  "ga_mean": 0.5,
+  "ga_roulette": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "bo_distinct_points": 29
+ },
+ "surrogate": {
+  "optimum": {
+   "B": 16,
+   "act": "relu",
+   "f1": 0.9626942809645648
+  },
+  "tol": 0.002,
+  "GA window (default)": {
+   "mean_regret": 0.0015731795333484267,
+   "median_regret": 0.00034485135208689455,
+   "p90_regret": 0.006708902884633918,
+   "success": 0.76,
+   "mean_unique_evals": 59.41,
+   "final_unique_genotypes": 10.53,
+   "best_ever_success": 0.95,
+   "best_ever_mean_regret": 0.00038760504150515127
+  },
+  "GA raw roulette": {
+   "mean_regret": 0.005093391332851278,
+   "median_regret": 0.005512769549417318,
+   "p90_regret": 0.010489832576694802,
+   "success": 0.33,
+   "mean_unique_evals": 68.38,
+   "final_unique_genotypes": 10.83,
+   "best_ever_success": 0.87,
+   "best_ever_mean_regret": 0.0008044635699065217
+  },
+  "GA no selection": {
+   "mean_regret": 0.0053222578024241345,
+   "median_regret": 0.005697114671255776,
+   "p90_regret": 0.010486489105025032,
+   "success": 0.29,
+   "mean_unique_evals": 68.71,
+   "final_unique_genotypes": 10.83,
+   "best_ever_success": 0.87,
+   "best_ever_mean_regret": 0.0008018053739961095
+  },
+  "GA no mutation": {
+   "mean_regret": 0.003539623855261017,
+   "median_regret": 0.0028371937771560773,
+   "p90_regret": 0.007473295927369062,
+   "success": 0.47,
+   "mean_unique_evals": 23.55,
+   "final_unique_genotypes": 1.59,
+   "best_ever_success": 0.66,
+   "best_ever_mean_regret": 0.001929878026094304
+  },
+  "GA no crossover": {
+   "mean_regret": 0.0018202087259397836,
+   "median_regret": 0.00023940825980939273,
+   "p90_regret": 0.006243368092674386,
+   "success": 0.69,
+   "mean_unique_evals": 50.79,
+   "final_unique_genotypes": 9.71,
+   "best_ever_success": 0.88,
+   "best_ever_mean_regret": 0.00053773603273922
+  },
+  "random search (59 evals)": {
+   "mean_regret": 0.0008110904860104417,
+   "median_regret": 0.00016408606018902816,
+   "p90_regret": 0.0028472171215123687,
+   "success": 0.85,
+   "mean_unique_evals": 59.0
+  },
+  "ga_mean_curve": [
+   0.9377,
+   0.9396,
+   0.9413,
+   0.9443,
+   0.9464,
+   0.948,
+   0.9493,
+   0.9505,
+   0.951,
+   0.9515,
+   0.952,
+   0.9531,
+   0.9533,
+   0.9536,
+   0.9536,
+   0.9538,
+   0.9543,
+   0.9543,
+   0.9541,
+   0.9539,
+   0.9538
+  ]
+ },
+ "bo_surr": {
+  "BO (30 evals)": {
+   "mean_regret": 0.0,
+   "median_regret": 0.0,
+   "p90_regret": 0.0,
+   "success": 1.0,
+   "mean_unique_evals": 30.0
+  },
+  "random search (30 evals)": {
+   "mean_regret": 0.0015924856624211503,
+   "median_regret": 0.0004436446878833822,
+   "p90_regret": 0.00487195369234017,
+   "success": 0.6666666666666666,
+   "mean_unique_evals": 30.0
+  }
+ },
+ "noisy": {
+  "sigma": 0.003890915749960756,
+  "GA": {
+   "mean_true_regret": 0.002679069148117789,
+   "success": 0.6333333333333333,
+   "mean_optimism": 0.004162885959304045
+  },
+  "BO": {
+   "mean_true_regret": 0.0024442326714025466,
+   "success": 0.6,
+   "mean_optimism": 0.004306940791604675
+  }
+ }
+}

@@ -1,0 +1,39 @@
+  [    13s] B=  16 relu    F1=0.9627 best_ep= 69 ran= 89
+  [    22s] B=  23 relu    F1=0.9622 best_ep= 83 ran=103
+  [    29s] B=  32 relu    F1=0.9574 best_ep= 81 ran=101
+  [    34s] B=  45 relu    F1=0.9553 best_ep= 59 ran= 79
+  [    39s] B=  64 relu    F1=0.9554 best_ep= 90 ran=110
+  [    45s] B=  91 relu    F1=0.9532 best_ep=108 ran=128
+  [    56s] B= 128 relu    F1=0.9517 best_ep=191 ran=211
+  [    63s] B= 181 relu    F1=0.9523 best_ep=207 ran=227
+  [    68s] B= 256 relu    F1=0.9457 best_ep=193 ran=213
+  [    73s] B= 362 relu    F1=0.9398 best_ep=165 ran=185
+  [    80s] B= 512 relu    F1=0.9379 best_ep=247 ran=267
+  [    88s] B= 724 relu    F1=0.9359 best_ep=302 ran=322
+  [    96s] B=1024 relu    F1=0.9161 best_ep=237 ran=257
+  [   142s] B=  16 sigmoid F1=0.9605 best_ep=219 ran=239
+  [   167s] B=  23 sigmoid F1=0.9521 best_ep=145 ran=165
+  [   193s] B=  32 sigmoid F1=0.9510 best_ep=197 ran=217
+  [   225s] B=  45 sigmoid F1=0.9476 best_ep=233 ran=253
+  [   253s] B=  64 sigmoid F1=0.9474 best_ep=284 ran=304
+  [   282s] B=  91 sigmoid F1=0.9388 best_ep=331 ran=351
+  [   294s] B= 128 sigmoid F1=0.9102 best_ep=136 ran=156
+  [   309s] B= 181 sigmoid F1=0.9103 best_ep=208 ran=228
+  [   326s] B= 256 sigmoid F1=0.9103 best_ep=310 ran=330
+  [   344s] B= 362 sigmoid F1=0.9066 best_ep=314 ran=334
+  [   362s] B= 512 sigmoid F1=0.8988 best_ep=327 ran=347
+  [   381s] B= 724 sigmoid F1=0.8960 best_ep=385 ran=405
+  [   401s] B=1024 sigmoid F1=0.8903 best_ep=384 ran=404
+  [   416s] B=  16 tanh    F1=0.9557 best_ep= 49 ran= 69
+  [   431s] B=  23 tanh    F1=0.9552 best_ep= 82 ran=102
+  [   447s] B=  32 tanh    F1=0.9549 best_ep= 90 ran=110
+  [   469s] B=  45 tanh    F1=0.9541 best_ep=128 ran=148
+  [   491s] B=  64 tanh    F1=0.9558 best_ep=171 ran=191
+  [   507s] B=  91 tanh    F1=0.9489 best_ep=139 ran=159
+  [   527s] B= 128 tanh    F1=0.9478 best_ep=192 ran=212
+  [   548s] B= 181 tanh    F1=0.9510 best_ep=248 ran=268
+  [   577s] B= 256 tanh    F1=0.9473 best_ep=420 ran=440
+  [   605s] B= 362 tanh    F1=0.9468 best_ep=364 ran=384
+  [   632s] B= 512 tanh    F1=0.9321 best_ep=385 ran=405
+  [   641s] B= 724 tanh    F1=0.9013 best_ep=129 ran=149
+  [   655s] B=1024 tanh    F1=0.9041 best_ep=239 ran=259
